@@ -1,3 +1,0 @@
-﻿1. Extrayez entièrement le ZIP dans un dossier Windows.
-2. Double-cliquez sur Installer_MusicManager.bat (Internet requis pour FFmpeg et Deno).
-3. Ouvrez Music Manager depuis le Bureau et renseignez votre chaîne dans Réglages.
